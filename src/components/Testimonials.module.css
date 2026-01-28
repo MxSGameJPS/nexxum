@@ -1,0 +1,133 @@
+.testimonials {
+  padding: 6rem 0;
+  background-color: #f8f9fa;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  text-align: center;
+}
+
+.title {
+  font-size: 2rem;
+  color: var(--primary);
+  margin-bottom: 4rem;
+}
+
+.slider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  position: relative;
+}
+
+.contentWrapper {
+  width: 100%;
+  max-width: 800px;
+  min-height: 250px; /* Prevent layout shift */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.quote {
+  font-size: 1.5rem;
+  line-height: 1.6;
+  font-style: italic;
+  color: var(--text-main);
+  font-weight: 500;
+}
+
+.authorInfo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  background-color: var(--secondary);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.name {
+  color: var(--primary);
+  font-size: 1.1rem;
+}
+
+.role {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.navButton {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 0.5rem;
+  transition: color 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navButton:hover {
+  color: var(--primary);
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 3rem;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #ddd;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.activeDot {
+  background-color: var(--primary);
+}
+
+@media (max-width: 768px) {
+  .quote {
+    font-size: 1.2rem;
+  }
+
+  .navButton {
+    display: none; /* Hide arrows on small screens, rely on swipe or dots */
+  }
+}
